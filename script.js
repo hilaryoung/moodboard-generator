@@ -50,10 +50,10 @@ async function fetchPexelsImages(userInput) {
     },
   });
 
-  // Convert the response into usable JavaScript data
+  // Convert the response into usable JavaScript data.
   const data = await response.json();
 
-  // Send the data back to where this function was called
+  // Send the data back to where this function was called.
   return data;
 }
 
